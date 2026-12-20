@@ -1,6 +1,6 @@
 # Amir Games Studio
 
-Source of https://amirhosseinh73.github.io/, the home page of Amir Games Studio: casual mobile games for Android, made by one developer.
+Source of https://amirgamesstudio.github.io/, the home page of Amir Games Studio: casual mobile games for Android, made by one developer.
 
 It is a single static page (`index.html`), with no build step and no dependencies.
 
@@ -8,13 +8,14 @@ It is a single static page (`index.html`), with no build step and no dependencie
 
 - **Available now:** Alien Escape, with a Google Play link.
 - **Coming soon:** Ring Run, Baby Chaos 1, Rope Walker, Spinten, Qalamkar.
-- **Contact:** email, GitHub and LinkedIn.
+- **Contact:** email and GitHub.
 - Footer: link to the privacy policy.
 
 ## Files
 
 ```
 index.html     the whole site (HTML + CSS)
+app-ads.txt    AdMob seller declaration (must stay at the site root)
 icons/         optional local fallback icons
 ```
 
@@ -22,7 +23,7 @@ icons/         optional local fallback icons
 
 Icons are loaded from the content repo:
 
-`https://raw.githubusercontent.com/amirhosseinh73/amir-games-content/main/shared/icons/<name>.png`
+`https://raw.githubusercontent.com/AmirGamesStudio/amir-games-content/main/shared/icons/<name>.png`
 
 If that fails, the page tries `icons/<name>.png` in this repo, and if that fails too, it shows a letter tile (for example `AE`). So a missing icon never shows a broken image.
 
@@ -42,17 +43,16 @@ To change an icon, replace the file in `amir-games-content/shared/icons/` (see t
 
 ## Deploy
 
-GitHub Pages serves the `main` branch of the repo `amirhosseinh73.github.io`. Commit and push, and the site updates in about a minute.
+GitHub Pages serves the `main` branch of the repo `AmirGamesStudio.github.io`. Commit and push, and the site updates in about a minute.
 
 Preview locally by opening `index.html` in a browser.
 
 ## Related
 
-- Content for the games: https://github.com/amirhosseinh73/amir-games-content
-- Privacy policy: https://amirhosseinh73.github.io/amir-games-privacy/
+- Content for the games: https://github.com/AmirGamesStudio/amir-games-content
+- Privacy policy: https://amirgamesstudio.github.io/amir-games-privacy/
 
 ## Contact
 
-- Email: amirhoseinh1373@gmail.com
-- GitHub: https://github.com/amirhosseinh73/
-- LinkedIn: https://www.linkedin.com/in/hassani-amirhossein/
+- Email: parisashafiee859@gmail.com
+- GitHub: https://github.com/AmirGamesStudio/
