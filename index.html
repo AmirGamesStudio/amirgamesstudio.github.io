@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Amir Games - Indie mobile games</title>
-<meta name="description" content="Amir Games makes casual mobile games for Android. Play Alien Escape, and follow Ring Run, Baby Chaos and Rope Walker.">
+<title>Amir Games Studio - Indie mobile games</title>
+<meta name="description" content="Amir Games Studio makes casual mobile games for Android. Play Alien Escape, and follow Ring Run, Baby Chaos 1, Rope Walker, Spinten and Qalamkar.">
 <meta name="theme-color" content="#0b1026">
 <style>
   :root{--bg:#0b1026;--panel:#141b3a;--panel2:#1a2350;--text:#eef1ff;--muted:#a7b0d8;--accent:#ffc83d;--green:#5fd35f;--line:#2a356b}
@@ -29,6 +29,8 @@
   .icon.b{background:linear-gradient(135deg,#444,#111)}
   .icon.c{background:linear-gradient(135deg,#f0a07a,#c9674a)}
   .icon.d{background:linear-gradient(135deg,#4ea3d9,#2b5d8f)}
+  .icon.e{background:linear-gradient(135deg,#9b5de5,#5b2a9e)}
+  .icon.f{background:linear-gradient(135deg,#d9822b,#8f3d1c)}
   .card h3{margin:0;font-size:20px}
   .badge{display:inline-block;margin-top:2px;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.3px}
   .badge.live{background:rgba(95,211,95,.15);color:var(--green);border:1px solid rgba(95,211,95,.45)}
@@ -39,6 +41,11 @@
   .btn:hover{filter:brightness(1.07)}
   .btn.off{background:transparent;color:var(--muted);border:1px dashed var(--line);cursor:default;font-weight:600}
   .btn.off:hover{filter:none}
+  .contact{margin-top:8px}
+  .contact ul{list-style:none;margin:0;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+  .contact li{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;overflow-wrap:anywhere}
+  .contact small{display:block;color:var(--muted);font-size:12px;letter-spacing:.4px;text-transform:uppercase;margin-bottom:2px}
+  .contact a{color:#cfd6ff}
   footer{margin:56px 0 0;padding:28px 0 48px;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px}
   footer a{color:#cfd6ff}
   footer .links{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-bottom:10px}
@@ -47,7 +54,7 @@
 <body>
 <div class="wrap">
   <header>
-    <h1>Amir <span>Games</span></h1>
+    <h1>Amir <span>Games</span> Studio</h1>
     <p>Casual mobile games for Android, made by one developer. Jump in, play a few minutes, beat your own record.</p>
   </header>
 
@@ -56,7 +63,7 @@
     <div class="grid">
       <article class="card live">
         <div class="top">
-          <div class="icon a">AE<img src="icons/alien-escape.png" alt="" onerror="this.remove()"></div>
+          <div class="icon a">AE<img src="https://raw.githubusercontent.com/amirhosseinh73/amir-games-content/main/shared/icons/alien-escape.png" data-fallback="icons/alien-escape.png" alt="" loading="lazy" onerror="if(this.dataset.fallback){var f=this.dataset.fallback;this.dataset.fallback='';this.src=f}else{this.remove()}"></div>
           <div><h3>Alien Escape</h3><span class="badge live">On Google Play</span></div>
         </div>
         <p>A little alien is stuck in a solar system full of orbits. Jump between rings, collect crystals, dodge enemies and escape through the wormhole before time runs out. 45 levels, ship skins, daily rewards.</p>
@@ -68,7 +75,7 @@
     <div class="grid">
       <article class="card">
         <div class="top">
-          <div class="icon b">RR<img src="icons/ring-run.png" alt="" onerror="this.remove()"></div>
+          <div class="icon b">RR<img src="https://raw.githubusercontent.com/amirhosseinh73/amir-games-content/main/shared/icons/ring-run.png" data-fallback="icons/ring-run.png" alt="" loading="lazy" onerror="if(this.dataset.fallback){var f=this.dataset.fallback;this.dataset.fallback='';this.src=f}else{this.remove()}"></div>
           <div><h3>Ring Run</h3><span class="badge soon">Coming soon</span></div>
         </div>
         <p>A fast arcade game of rings and reflexes. How long can you keep running?</p>
@@ -77,8 +84,8 @@
 
       <article class="card">
         <div class="top">
-          <div class="icon c">BC<img src="icons/baby-chaos.png" alt="" onerror="this.remove()"></div>
-          <div><h3>Baby Chaos</h3><span class="badge soon">Coming soon</span></div>
+          <div class="icon c">BC1<img src="https://raw.githubusercontent.com/amirhosseinh73/amir-games-content/main/shared/icons/baby-chaos-1.png" data-fallback="icons/baby-chaos-1.png" alt="" loading="lazy" onerror="if(this.dataset.fallback){var f=this.dataset.fallback;this.dataset.fallback='';this.src=f}else{this.remove()}"></div>
+          <div><h3>Baby Chaos 1</h3><span class="badge soon">Coming soon</span></div>
         </div>
         <p>A cleaning comedy: the baby makes the mess, you put the house back together before it all falls apart.</p>
         <span class="btn off">Coming soon</span>
@@ -86,22 +93,49 @@
 
       <article class="card">
         <div class="top">
-          <div class="icon d">RW<img src="icons/rope-walker.png" alt="" onerror="this.remove()"></div>
+          <div class="icon d">RW<img src="https://raw.githubusercontent.com/amirhosseinh73/amir-games-content/main/shared/icons/rope-walker.png" data-fallback="icons/rope-walker.png" alt="" loading="lazy" onerror="if(this.dataset.fallback){var f=this.dataset.fallback;this.dataset.fallback='';this.src=f}else{this.remove()}"></div>
           <div><h3>Rope Walker</h3><span class="badge soon">Coming soon</span></div>
         </div>
         <p>Walk a rope between mountain peaks and keep your balance with a long wooden stick, through wind, rain and fog.</p>
         <span class="btn off">Coming soon</span>
       </article>
+
+      <article class="card">
+        <div class="top">
+          <div class="icon e">SP<img src="https://raw.githubusercontent.com/amirhosseinh73/amir-games-content/main/shared/icons/spinten.png" data-fallback="icons/spinten.png" alt="" loading="lazy" onerror="if(this.dataset.fallback){var f=this.dataset.fallback;this.dataset.fallback='';this.src=f}else{this.remove()}"></div>
+          <div><h3>Spinten</h3><span class="badge soon">Coming soon</span></div>
+        </div>
+        <p>A new casual game from Amir Games Studio. More details soon.</p>
+        <span class="btn off">Coming soon</span>
+      </article>
+
+      <!--<article class="card">
+        <div class="top">
+          <div class="icon f">QK<img src="https://raw.githubusercontent.com/amirhosseinh73/amir-games-content/main/shared/icons/qalamkar.png" data-fallback="icons/qalamkar.png" alt="" loading="lazy" onerror="if(this.dataset.fallback){var f=this.dataset.fallback;this.dataset.fallback='';this.src=f}else{this.remove()}"></div>
+          <div><h3>Qalamkar</h3><span class="badge soon">Coming soon</span></div>
+        </div>
+        <p>A cozy craft game about Persian Qalamkar block printing: pick a stamp, dip it in ink and press it on cloth.</p>
+        <span class="btn off">Coming soon</span>
+      </article>-->
     </div>
+    <section class="contact" id="contact">
+      <h2>Contact</h2>
+      <ul>
+        <li><small>Email</small><a href="mailto:amirhoseinh1373@gmail.com">amirhoseinh1373@gmail.com</a></li>
+        <li><small>GitHub</small><a href="https://github.com/amirhosseinh73/" target="_blank" rel="noopener">github.com/amirhosseinh73</a></li>
+        <li><small>LinkedIn</small><a href="https://www.linkedin.com/in/hassani-amirhossein/" target="_blank" rel="noopener">linkedin.com/in/hassani-amirhossein</a></li>
+      </ul>
+    </section>
   </main>
 
   <footer>
     <div class="links">
       <a href="https://amirhosseinh73.github.io/amir-games-privacy/">Privacy Policy</a>
-      <a href="mailto:amirhoseinh1373@gmail.com">Contact</a>
+      <a href="#contact">Contact</a>
     </div>
-    <div>&copy; 2026 Amir Games</div>
+    <div>&copy; 2026 Amir Games Studio</div>
   </footer>
 </div>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "6630213936134feba31006dcdc276850"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
