@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amir Games - Indie mobile games</title>
+<meta name="description" content="Amir Games makes casual mobile games for Android. Play Alien Escape, and follow Ring Run, Baby Chaos and Rope Walker.">
+<meta name="theme-color" content="#0b1026">
+<style>
+  :root{--bg:#0b1026;--panel:#141b3a;--panel2:#1a2350;--text:#eef1ff;--muted:#a7b0d8;--accent:#ffc83d;--green:#5fd35f;--line:#2a356b}
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{background:radial-gradient(1200px 600px at 50% -10%,#1b2660 0,var(--bg) 60%) no-repeat,var(--bg);color:var(--text);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.5;min-height:100vh}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  header{padding:56px 0 24px;text-align:center}
+  header h1{margin:0 0 8px;font-size:clamp(32px,6vw,52px);letter-spacing:.5px}
+  header h1 span{color:var(--accent)}
+  header p{margin:0 auto;max-width:560px;color:var(--muted);font-size:18px}
+  h2{font-size:22px;margin:36px 0 16px}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+  .card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:12px}
+  .card.live{border-color:#d9a92c;box-shadow:0 0 0 1px rgba(255,200,61,.25),0 10px 30px rgba(0,0,0,.35)}
+  .top{display:flex;gap:14px;align-items:center}
+  .icon{position:relative;width:64px;height:64px;border-radius:16px;flex:none;display:grid;place-items:center;
+    font-weight:800;font-size:22px;color:#fff;background:linear-gradient(135deg,#3b4bd6,#8a3fd9);overflow:hidden}
+  .icon img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .icon.a{background:linear-gradient(135deg,#2fb344,#157a2a)}
+  .icon.b{background:linear-gradient(135deg,#444,#111)}
+  .icon.c{background:linear-gradient(135deg,#f0a07a,#c9674a)}
+  .icon.d{background:linear-gradient(135deg,#4ea3d9,#2b5d8f)}
+  .card h3{margin:0;font-size:20px}
+  .badge{display:inline-block;margin-top:2px;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.3px}
+  .badge.live{background:rgba(95,211,95,.15);color:var(--green);border:1px solid rgba(95,211,95,.45)}
+  .badge.soon{background:rgba(167,176,216,.12);color:var(--muted);border:1px solid var(--line)}
+  .card p{margin:0;color:var(--muted);flex:1}
+  .btn{display:block;text-align:center;text-decoration:none;font-weight:800;padding:12px 16px;border-radius:12px;color:#241a00;
+    background:linear-gradient(180deg,#ffd964,#f1a91b)}
+  .btn:hover{filter:brightness(1.07)}
+  .btn.off{background:transparent;color:var(--muted);border:1px dashed var(--line);cursor:default;font-weight:600}
+  .btn.off:hover{filter:none}
+  footer{margin:56px 0 0;padding:28px 0 48px;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px}
+  footer a{color:#cfd6ff}
+  footer .links{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-bottom:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Amir <span>Games</span></h1>
+    <p>Casual mobile games for Android, made by one developer. Jump in, play a few minutes, beat your own record.</p>
+  </header>
+
+  <main>
+    <h2>Available now</h2>
+    <div class="grid">
+      <article class="card live">
+        <div class="top">
+          <div class="icon a">AE<img src="icons/alien-escape.png" alt="" onerror="this.remove()"></div>
+          <div><h3>Alien Escape</h3><span class="badge live">On Google Play</span></div>
+        </div>
+        <p>A little alien is stuck in a solar system full of orbits. Jump between rings, collect crystals, dodge enemies and escape through the wormhole before time runs out. 45 levels, ship skins, daily rewards.</p>
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.amir.games.alienescape">Get it on Google Play</a>
+      </article>
+    </div>
+
+    <h2>Coming soon</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="top">
+          <div class="icon b">RR<img src="icons/ring-run.png" alt="" onerror="this.remove()"></div>
+          <div><h3>Ring Run</h3><span class="badge soon">Coming soon</span></div>
+        </div>
+        <p>A fast arcade game of rings and reflexes. How long can you keep running?</p>
+        <span class="btn off">Coming soon</span>
+      </article>
+
+      <article class="card">
+        <div class="top">
+          <div class="icon c">BC<img src="icons/baby-chaos.png" alt="" onerror="this.remove()"></div>
+          <div><h3>Baby Chaos</h3><span class="badge soon">Coming soon</span></div>
+        </div>
+        <p>A cleaning comedy: the baby makes the mess, you put the house back together before it all falls apart.</p>
+        <span class="btn off">Coming soon</span>
+      </article>
+
+      <article class="card">
+        <div class="top">
+          <div class="icon d">RW<img src="icons/rope-walker.png" alt="" onerror="this.remove()"></div>
+          <div><h3>Rope Walker</h3><span class="badge soon">Coming soon</span></div>
+        </div>
+        <p>Walk a rope between mountain peaks and keep your balance with a long wooden stick, through wind, rain and fog.</p>
+        <span class="btn off">Coming soon</span>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="links">
+      <a href="https://amirhosseinh73.github.io/amir-games-privacy/">Privacy Policy</a>
+      <a href="mailto:amirhoseinh1373@gmail.com">Contact</a>
+    </div>
+    <div>&copy; 2026 Amir Games</div>
+  </footer>
+</div>
+</body>
+</html>
